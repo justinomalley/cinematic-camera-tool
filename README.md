@@ -59,7 +59,7 @@ Supports camera panning, zooming, drag-and-drop positioning, and manual transfor
 
 ---
 
-## Roadmap / Coming Soon
+## Potential Future Features
 
 - Distance-based speed smoothing (arc-length parameterization for spline motion)
 - Additional transition options and easing curves
